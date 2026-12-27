@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" preserveAspectRatio="none">
+  <defs>
+    <filter id="diffuse" x="-50%" y="-70%" width="200%" height="240%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="focus" x="-35%" y="-50%" width="170%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <linearGradient id="water" gradientUnits="userSpaceOnUse" x1="338" y1="458" x2="884" y2="43">
+      <stop stop-color="#8deaff"/>
+      <stop offset=".26" stop-color="#0593c6"/>
+      <stop offset=".48" stop-color="#03c8fa"/>
+      <stop offset=".76" stop-color="#007fc8"/>
+      <stop offset="1" stop-color="#84faff"/>
+    </linearGradient>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="336" y1="650" x2="1040" y2="270">
+      <stop stop-color="#52dcfe"/>
+      <stop offset=".17" stop-color="#f8ffff"/>
+      <stop offset=".38" stop-color="#ff93cf"/>
+      <stop offset=".69" stop-color="#d83995"/>
+      <stop offset=".9" stop-color="#ff6eb7"/>
+      <stop offset="1" stop-color="#ffcfdf"/>
+    </linearGradient>
+    <linearGradient id="glass">
+      <stop stop-color="#fff" stop-opacity=".54"/>
+      <stop offset=".17" stop-color="#fff" stop-opacity=".14"/>
+      <stop offset=".54" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".89" stop-color="#057db7" stop-opacity=".08"/>
+      <stop offset=".98" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".54"/>
+    </linearGradient>
+    <pattern id="flutes" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(14)">
+      <rect width="22" height="22" fill="url(#glass)"/>
+    </pattern>
+    <radialGradient id="edge">
+      <stop stop-color="white"/>
+      <stop offset=".55" stop-color="white" stop-opacity=".75"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="fade">
+      <ellipse cx="715" cy="320" rx="532" ry="430" fill="url(#edge)"/>
+    </mask>
+    <path id="arc" d="M-52 690C658 663 183 44 789 61Q912 65 1070-82"/>
+    <path id="return" d="M212 745C442 493 705 623 874 426Q967 317 1070 119"/>
+  </defs>
+  <g fill="none">
+    <g filter="url(#diffuse)">
+      <use href="#arc" stroke="url(#water)" stroke-width="140" opacity=".65"/>
+      <use href="#return" stroke="url(#light)" stroke-width="136" opacity=".74"/>
+      <path d="M450 605C829 361 946 719 1106 174" stroke="#ff78ae" stroke-width="84" opacity=".39"/>
+    </g>
+    <g filter="url(#focus)">
+      <use href="#arc" stroke="url(#water)" stroke-width="35" opacity=".79"/>
+      <path d="M136 673C586 596 228 68 768 89Q988 98 1090-89" stroke="white" stroke-width="20"/>
+      <use href="#return" stroke="url(#light)" stroke-width="37" opacity=".72"/>
+      <path d="M227 712C442 502 724 668 888 449Q986 318 1079 176" stroke="white" stroke-width="18"/>
+    </g>
+  </g>
+  <path d="M44 690C663 666 147 2 779 38Q923 45 1082-104C934 91 898 98 727 98C226 98 654 712 44 690" fill="url(#water)" opacity=".46"/>
+  <path d="M315 662C508 513 779 687 940 370L1040 192Q929 501 816 532C655 597 527 507 315 662" fill="url(#light)" opacity=".48"/>
+  <path d="M151 668C577 571 237 79 749 79Q928 79 1053-62" fill="none" stroke="white" stroke-width="3" opacity=".85"/>
+  <rect width="1000" height="650" fill="url(#flutes)" mask="url(#fade)" opacity=".72"/>
+</svg>

@@ -1,66 +1,177 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research — Yi Zhang</title>
-<meta name="description" content="Real2Sim for robot learning: separating visual, geometric and physical fidelity, and measuring which one a policy actually depends on.">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
-</head>
-<body data-lang="en">
-<nav class="top" id="topnav"></nav>
-
-<div class="wrap">
-<div class="page-title">
-  <h1 data-i18n="research_title"></h1>
-  <p class="sub" data-i18n="research_sub"></p>
-</div>
-
-<section>
-  <div class="prose" data-i18n="r_lead"></div>
-</section>
-
-<section>
-  <div class="research-block">
-    <h3 data-i18n="r1_t"></h3>
-    <p class="role" data-i18n="r1_role"></p>
-    <div class="prose" data-i18n="r1_b1"></div>
-    <div class="prose" data-i18n="r1_b2"></div>
-    <div class="prose" data-i18n="r1_b3"></div>
-    <div class="figure" data-fig="real2sim-fidelity">
-      <img class="fig-img" alt="">
-      <div class="fig-ph"><b data-i18n="r1_fig"></b><span data-i18n="r1_fig_hint"></span></div>
-    </div>
-  </div>
-
-  <div class="research-block">
-    <h3 data-i18n="r2_t"></h3>
-    <p class="role" data-i18n="r2_role"></p>
-    <div class="prose" data-i18n="r2_b1"></div>
-    <div class="prose" data-i18n="r2_b2"></div>
-    <div class="prose" data-i18n="r2_b3"></div>
-    <div class="figure" data-fig="tactile-real2sim">
-      <img class="fig-img" alt="">
-      <div class="fig-ph"><b data-i18n="r2_fig"></b><span data-i18n="r2_fig_hint"></span></div>
-    </div>
-  </div>
-
-  <div class="research-block">
-    <h3 data-i18n="r3_t"></h3>
-    <p class="role" data-i18n="r3_role"></p>
-    <div class="prose" data-i18n="r3_b1"></div>
-    <div class="prose" data-i18n="r3_b2"></div>
-    <div class="prose" data-i18n="r3_b3"></div>
-    <div class="figure" data-fig="neural-operator">
-      <img class="fig-img" alt="">
-      <div class="fig-ph"><b data-i18n="r3_fig"></b><span data-i18n="r3_fig_hint"></span></div>
-    </div>
-  </div>
-</section>
-
-<footer data-i18n="footer"></footer>
-</div>
-<script src="assets/js/site.js?v=1"></script>
-<script>render("research.html");</script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Yi Zhang" />
+    <meta name="theme-color" content="#fcffff" />
+    <title>Research · Yi Zhang</title>
+    <meta
+      name="description"
+      content="Yi Zhang’s research on numerical simulation, fluid dynamics, scene fidelity and robot learning, and questions about predictive world models."
+    />
+    <link rel="icon" href="assets/yz-small.svg?v=7" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/style.css?v=13" />
+    <link rel="stylesheet" href="assets/css/media.css?v=10" />
+    <script src="assets/js/content.js?v=11" defer></script>
+    <script src="assets/js/publications.js?v=11" defer></script>
+    <script src="assets/js/gripper.js?v=6" defer></script>
+    <script src="assets/js/site.js?v=12" defer></script>
+  </head>
+  <body data-page="research" id="top">
+    <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap bar">
+        <a class="brand" href="index.html"><img src="assets/yz.svg?v=7" width="40" height="40" alt="" />Yi Zhang</a>
+        <nav aria-label="Main navigation">
+          <a data-i18n="nav_intro" href="index.html">About</a
+          ><a data-i18n="nav_research" href="research.html" aria-current="page">Research</a
+          ><a data-i18n="nav_pubs" href="publications.html">Publications</a
+          ><a data-i18n="nav_exp" href="experience.html">Experience</a
+          ><a data-i18n="nav_connect" href="connect.html">Contact</a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language" hidden>
+          <button data-lang="en" lang="en" aria-label="English">EN</button>
+          <button data-lang="zh" lang="zh-Hans" aria-label="简体中文">简</button>
+          <button data-lang="zh-tw" lang="zh-Hant" aria-label="繁體中文">繁</button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <header class="page-title">
+        <div class="wrap">
+          <h1 data-i18n="research_title">Research</h1>
+          <p data-i18n="research_lead">
+            A change in the current bends a cable. A push sets an object in motion. Which physical processes
+            must a simulator capture for a robot to predict what will happen next?
+          </p>
+        </div>
+      </header>
+      <div class="wrap">
+        <section class="block study start" id="numerical">
+          <div class="text-art">
+            <div>
+              <header class="area-title" id="ocean">
+                <span aria-hidden="true">01</span>
+                <h2 data-i18n="area1_t">Numerical Simulation</h2>
+              </header>
+              <p data-i18n="area1_a">
+                How does a change in towing speed reshape an underwater cable array? I model how currents,
+                tension and the motion of a vessel interact during towing and deployment.
+              </p>
+              <p data-i18n="area1_b">
+                At POE Lab, Guangdong Ocean University, I studied cables, risers and submerged buoys using
+                lumped-mass models, computational fluid dynamics (CFD) and finite element analysis.
+              </p>
+              <noscript
+                ><a class="external" lang="en" href="https://doi.org/10.1016/j.marstruc.2025.103819"
+                  >Dynamics of a branched towed array</a
+                ></noscript
+              >
+            </div>
+            <figure class="media-slot" data-media="numerical"></figure>
+          </div>
+          <details class="related" hidden>
+            <summary>
+              <span data-i18n="papers_related">Related publications</span><span class="count"></span>
+            </summary>
+            <ol></ol>
+          </details>
+        </section>
+        <section class="block study" id="ai-cfd">
+          <div class="text-art">
+            <div>
+              <header class="area-title">
+                <span aria-hidden="true">02</span>
+                <h2 data-i18n="area2_t">AI for CFD</h2>
+              </header>
+              <p data-i18n="area2_a">
+                Can we predict how waves spread after splashdown when we have only a few observations? I study
+                how neural operators can forecast a changing wave field when the physics in simulation differs
+                from the real system.
+              </p>
+              <p data-i18n="area2_b">
+                I have also reviewed data-driven approaches to turbulence modelling. A related question is how
+                to infer transient heat loads from sparse measurements using physics-informed networks and
+                conditional flow matching.
+              </p>
+              <noscript
+                ><a class="external" lang="en" href="https://doi.org/10.3390/jmse11071440"
+                  >Machine learning for turbulence modelling · Review</a
+                ></noscript
+              >
+            </div>
+            <figure class="media-slot" data-media="cfd"></figure>
+          </div>
+          <details class="related" hidden>
+            <summary>
+              <span data-i18n="papers_related">Related publications</span><span class="count"></span>
+            </summary>
+            <ol></ol>
+          </details>
+        </section>
+        <section class="block study" id="robot-learning">
+          <div class="text-art">
+            <div>
+              <header class="area-title">
+                <span aria-hidden="true">03</span>
+                <h2 data-i18n="area3_t">Generative Simulation and Robot Learning</h2>
+              </header>
+              <p data-i18n="area3_a">
+                What might happen if a robot pushed a little harder or moved in another direction? I want to
+                explore how world models could let robots compare the consequences of different actions before
+                trying them.
+              </p>
+              <p data-i18n="area3_b">
+                At PAIRS Lab, I study which visual, geometric and physical details a simulated scene needs for
+                robot learning and evaluation. Reconstructing contact from vision and touch is one example.
+              </p>
+            </div>
+            <figure class="media-slot" data-media="robot"></figure>
+          </div>
+          <div class="robot-projects">
+            <section id="fidelity">
+              <h3 data-i18n="r1_t">Scene fidelity in Real2Sim</h3>
+              <p class="position" data-i18n="r1_role">PAIRS Lab · HKUST(GZ) · 2025 to present</p>
+              <p data-i18n="r1_a">
+                A reconstruction can reproduce the colour and shape of a block while getting friction wrong. I
+                study how each source of error affects policy training and whether evaluation in simulation
+                predicts behaviour on a real robot.
+              </p>
+              <p data-i18n="r1_b">
+                I focus on the physics of contact. I examine how a solver models contact forces and how its
+                assumptions affect the simulated response. My goal is to define measures of fidelity grounded in
+                mechanics.
+              </p>
+            </section>
+            <section id="tactile">
+              <h3 data-i18n="r2_t">Tactile Real2Sim</h3>
+              <p class="position" data-i18n="r2_role">PAIRS Lab · Tactile SimFoundry</p>
+              <p data-i18n="r2_a">
+                A camera can track a fingertip while a tactile sensor records changes at the contact surface. I
+                work on combining these signals to reconstruct interactions in simulation.
+              </p>
+              <p data-i18n="r2_b">
+                Grasping, inserting and pushing all depend on forces that are difficult to infer from video
+                alone. With Tactile SimFoundry, I aim to turn recorded interactions into environments where
+                robot policies can be trained and tested repeatedly.
+              </p>
+            </section>
+          </div>
+          <div class="experiment" data-grasp="look">
+            <p>
+              Take a simple block. Changing one property at a time helps separate the effects of appearance,
+              geometry and contact physics on a robot’s policy.
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span>© 2026 Yi Zhang · <span data-i18n="name">张仡</span></span
+      ><a data-i18n="top" href="#top" class="to-top">Back to top</a>
+    </footer>
+  </body>
 </html>

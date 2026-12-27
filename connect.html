@@ -1,39 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact — Yi Zhang</title>
-<meta name="description" content="Contact details, identifiers, affiliation and academic service for Yi Zhang, PAIRS Lab, HKUST(GZ).">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
-</head>
-<body data-lang="en">
-<nav class="top" id="topnav"></nav>
-
-<div class="wrap">
-<div class="page-title">
-  <h1 data-i18n="connect_title"></h1>
-  <p class="sub" data-i18n="connect_sub"></p>
-</div>
-
-<section>
-  <h2 data-i18n="c_email_h"></h2>
-  <div class="prose" data-i18n="c_email_p"></div>
-</section>
-
-<section>
-  <h2 data-i18n="c_ids_h"></h2>
-  <div class="prose" data-i18n="c_ids_p"></div>
-</section>
-
-<section>
-  <h2 data-i18n="c_aff_h"></h2>
-  <div class="prose" data-i18n="c_aff_p"></div>
-</section>
-
-<footer data-i18n="footer"></footer>
-</div>
-<script src="assets/js/site.js?v=1"></script>
-<script>render("connect.html");</script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Yi Zhang" />
+    <meta name="theme-color" content="#fcffff" />
+    <title>Contact · Yi Zhang</title>
+    <meta
+      name="description"
+      content="Contact Yi Zhang at PAIRS Lab, HKUST(GZ). Email, academic profiles and affiliation."
+    />
+    <link rel="icon" href="assets/yz-small.svg?v=7" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/style.css?v=13" />
+    <script src="assets/js/content.js?v=11" defer></script>
+    <script src="assets/js/site.js?v=12" defer></script>
+  </head>
+  <body data-page="connect" id="top">
+    <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap bar">
+        <a class="brand" href="index.html"><img src="assets/yz.svg?v=7" width="40" height="40" alt="" />Yi Zhang</a>
+        <nav aria-label="Main navigation">
+          <a data-i18n="nav_intro" href="index.html">About</a
+          ><a data-i18n="nav_research" href="research.html">Research</a
+          ><a data-i18n="nav_pubs" href="publications.html">Publications</a
+          ><a data-i18n="nav_exp" href="experience.html">Experience</a
+          ><a data-i18n="nav_connect" href="connect.html" aria-current="page">Contact</a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language" hidden>
+          <button data-lang="en" lang="en" aria-label="English">EN</button>
+          <button data-lang="zh" lang="zh-Hans" aria-label="简体中文">简</button>
+          <button data-lang="zh-tw" lang="zh-Hant" aria-label="繁體中文">繁</button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <header class="page-title">
+        <div class="wrap">
+          <h1 data-i18n="connect_title">Contact</h1>
+          <p data-i18n="connect_sub">Email is the fastest way to reach me.</p>
+        </div>
+      </header>
+      <div class="wrap contact">
+        <dl class="channels">
+          <div>
+            <dt data-i18n="main_mail">University email</dt>
+            <dd>
+              <a href="mailto:yzhang996@connect.hkust-gz.edu.cn">yzhang996@connect.hkust-gz.edu.cn</a>
+            </dd>
+          </div>
+          <div>
+            <dt data-i18n="other_mail">Other email</dt>
+            <dd><a href="mailto:zhangyi19492004@163.com">zhangyi19492004@163.com</a></dd>
+          </div>
+          <div>
+            <dt data-i18n="phone">Phone</dt>
+            <dd><a href="tel:+8615013491906">+86 150 1349 1906</a></dd>
+          </div>
+        </dl>
+        <section class="profiles">
+          <h2 data-i18n="c_ids_h">Identifiers & profiles</h2>
+          <a class="external" href="https://scholar.google.com/citations?user=YPHhw8gAAAAJ&hl=zh-CN"
+            >Google Scholar</a
+          ><a class="external" href="https://orcid.org/0009-0003-0639-8082">ORCID</a
+          ><a class="external" href="https://github.com/zhangyiCristino">GitHub</a
+          ><a class="external" href="https://www.linkedin.com/in/yi-zhang-9376a4316/">LinkedIn</a
+          ><a class="external" href="https://x.com/Marine_Yi_Zhang">X · @Marine_Yi_Zhang</a
+          ><a class="external" href="https://www.researchgate.net/profile/Yi-Zhang-950">ResearchGate</a>
+        </section>
+      </div>
+      <div class="wrap">
+        <section class="block address">
+          <a href="https://pairslab.github.io/"
+            ><img src="assets/logos/hkustgz.png" alt="PAIRS Lab · HKUST(GZ)" width="172"
+          /></a>
+          <div>
+            <h2 data-i18n="c_aff_h">Affiliation</h2>
+            <p data-i18n="address">PAIRS Lab, HKUST(GZ)<br />E3(C9) 508, Nansha, Guangzhou, China</p>
+          </div>
+          <p data-i18n="personal">Based in Shenzhen, China</p>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span>© 2026 Yi Zhang · <span data-i18n="name">张仡</span></span
+      ><a data-i18n="top" href="#top" class="to-top">Back to top</a>
+    </footer>
+  </body>
 </html>

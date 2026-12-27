@@ -1,29 +1,95 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Publications — Yi Zhang</title>
-<meta name="description" content="Publications by Yi Zhang: first-author and co-authored papers in ocean engineering, computational mechanics and physics-informed learning.">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
-</head>
-<body data-lang="en">
-<nav class="top" id="topnav"></nav>
-
-<div class="wrap">
-<div class="page-title">
-  <h1 data-i18n="pubs_title"></h1>
-  <p class="sub" data-i18n="pubs_sub"></p>
-</div>
-
-<section>
-  <div class="prose" data-i18n="pubs_note"></div>
-  <div id="pubGroups"></div>
-</section>
-
-<footer data-i18n="footer"></footer>
-</div>
-<script src="assets/js/site.js?v=1"></script>
-<script>render("publications.html");</script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Yi Zhang" />
+    <meta name="theme-color" content="#fcffff" />
+    <title>Publications · Yi Zhang</title>
+    <meta
+      name="description"
+      content="Publications by Yi Zhang on computational mechanics, ocean engineering, hydrodynamics and physics-informed machine learning."
+    />
+    <link rel="icon" href="assets/yz-small.svg?v=7" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/style.css?v=13" />
+    <link rel="stylesheet" href="assets/css/media.css?v=10" />
+    <script src="assets/js/content.js?v=11" defer></script>
+    <script src="assets/js/publications.js?v=11" defer></script>
+    <script src="assets/js/site.js?v=12" defer></script>
+  </head>
+  <body data-page="publications" id="top">
+    <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap bar">
+        <a class="brand" href="index.html"><img src="assets/yz.svg?v=7" width="40" height="40" alt="" />Yi Zhang</a>
+        <nav aria-label="Main navigation">
+          <a data-i18n="nav_intro" href="index.html">About</a
+          ><a data-i18n="nav_research" href="research.html">Research</a
+          ><a data-i18n="nav_pubs" href="publications.html" aria-current="page">Publications</a
+          ><a data-i18n="nav_exp" href="experience.html">Experience</a
+          ><a data-i18n="nav_connect" href="connect.html">Contact</a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language" hidden>
+          <button data-lang="en" lang="en" aria-label="English">EN</button>
+          <button data-lang="zh" lang="zh-Hans" aria-label="简体中文">简</button>
+          <button data-lang="zh-tw" lang="zh-Hant" aria-label="繁體中文">繁</button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <header class="page-title">
+        <div class="wrap">
+          <h1 data-i18n="publications">Publications</h1>
+          <p id="publication-count"></p>
+          <a
+            class="metrics external"
+            data-i18n="metrics"
+            href="https://scholar.google.com/citations?user=YPHhw8gAAAAJ&amp;hl=zh-CN"
+            >Full profile on Google Scholar</a
+          >
+        </div>
+      </header>
+      <div class="wrap">
+        <div class="filters" hidden>
+          <div class="scope-row">
+            <div id="scope" role="group">
+              <button data-filter="total" data-i18n="total" aria-pressed="true">All</button>
+              <button data-filter="first" data-i18n="first" aria-pressed="false">First author</button>
+            </div>
+            <button id="show-figures" aria-controls="papers" aria-pressed="false">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <circle cx="9" cy="10" r="1.6" />
+                <path d="m4 18 4-4 3.5 3.5 5-6 4.5 5" />
+              </svg>
+              <span data-i18n="figures">Figures</span>
+            </button>
+          </div>
+          <select id="year" aria-label="Filter by year"></select>
+          <label class="search"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10" cy="10" r="6.7" />
+              <path d="m15 15 6 6" /></svg
+            ><input type="search" id="query" aria-label="Search publications"
+          /></label>
+        </div>
+        <div class="feedback" hidden>
+          <span aria-live="polite"></span><button data-i18n="reset" id="reset">Clear filters</button>
+        </div>
+        <div id="papers">
+          <noscript
+            ><a href="https://scholar.google.com/citations?user=YPHhw8gAAAAJ&amp;hl=zh-CN"
+              >Full publications on Google Scholar</a
+            ></noscript
+          >
+        </div>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span>© 2026 Yi Zhang · <span data-i18n="name">张仡</span></span
+      ><a data-i18n="top" href="#top" class="to-top">Back to top</a>
+    </footer>
+  </body>
 </html>

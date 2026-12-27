@@ -1,33 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Experience — Yi Zhang</title>
-<meta name="description" content="Research groups and industry placement: PAIRS Lab at HKUST(GZ), POE Lab at Guangdong Ocean University, and R&D assistant work at Shanghai Naai Laboratory Instrument.">
-<link rel="stylesheet" href="assets/css/style.css?v=1">
-</head>
-<body data-lang="en">
-<nav class="top" id="topnav"></nav>
-
-<div class="wrap">
-<div class="page-title">
-  <h1 data-i18n="exp_title"></h1>
-  <p class="sub" data-i18n="exp_sub"></p>
-</div>
-
-<section>
-  <div id="expList"></div>
-</section>
-
-<section>
-  <h2 data-i18n="svc_h"></h2>
-  <ul class="awards" id="svcList"></ul>
-</section>
-
-<footer data-i18n="footer"></footer>
-</div>
-<script src="assets/js/site.js?v=1"></script>
-<script>render("experience.html");</script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Yi Zhang" />
+    <meta name="theme-color" content="#fcffff" />
+    <title>Experience · Yi Zhang</title>
+    <meta
+      name="description"
+      content="Research at PAIRS Lab at HKUST(GZ), POE Lab at Guangdong Ocean University, industry experience, education and academic service."
+    />
+    <link rel="icon" href="assets/yz-small.svg?v=7" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/style.css?v=13" />
+    <script src="assets/js/content.js?v=11" defer></script>
+    <script src="assets/js/site.js?v=12" defer></script>
+  </head>
+  <body data-page="experience" id="top">
+    <a data-i18n="skip" class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap bar">
+        <a class="brand" href="index.html"><img src="assets/yz.svg?v=7" width="40" height="40" alt="" />Yi Zhang</a>
+        <nav aria-label="Main navigation">
+          <a data-i18n="nav_intro" href="index.html">About</a
+          ><a data-i18n="nav_research" href="research.html">Research</a
+          ><a data-i18n="nav_pubs" href="publications.html">Publications</a
+          ><a data-i18n="nav_exp" href="experience.html" aria-current="page">Experience</a
+          ><a data-i18n="nav_connect" href="connect.html">Contact</a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language" hidden>
+          <button data-lang="en" lang="en" aria-label="English">EN</button>
+          <button data-lang="zh" lang="zh-Hans" aria-label="简体中文">简</button>
+          <button data-lang="zh-tw" lang="zh-Hant" aria-label="繁體中文">繁</button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <header class="page-title">
+        <div class="wrap">
+          <h1 data-i18n="exp_title">Experience</h1>
+          <p data-i18n="groups">Research and industry experience</p>
+        </div>
+      </header>
+      <div class="wrap">
+        <section class="block start jobs">
+          <h2 data-i18n="research_exp" class="sr-only">Research & industry</h2>
+          <article class="job">
+            <h3 data-i18n="x1_t">PAIRS Lab · The Hong Kong University of Science and Technology (Guangzhou)</h3>
+            <p data-i18n="x1_role" class="position">
+              Research assistant, Prof. Fangqiang Ding · Sep 2025 – present
+            </p>
+            <ul class="list" id="x1_b">
+              <li>
+                <b>Real2Sim scene fidelity evaluation.</b> What do robot training and evaluation pipelines
+                actually require from high-fidelity simulated scenes? Separating visual fidelity, geometric
+                consistency and physics consistency, and testing how each affects policy performance.
+              </li>
+              <li>
+                <b>Tactile Real2Sim / Tactile SimFoundry.</b> Reconstructing real visual–tactile interaction
+                data into simulatable environments for contact-rich robot manipulation, used for both policy
+                training and evaluation.
+              </li>
+            </ul>
+          </article>
+          <article class="job">
+            <h3 data-i18n="x2_t">POE Lab (Poetic Ocean Engineering Team) · Guangdong Ocean University</h3>
+            <p data-i18n="x2_role" class="position">
+              Undergraduate researcher, Prof. Dapeng Zhang · Oct 2022 – Jun 2026
+            </p>
+            <ul class="list" id="x2_b">
+              <li>
+                Dynamic response of offshore structures: hydrodynamic analysis of subsea pipelines and cables by
+                lumped-mass method, CFD and FEM, plus data-driven and machine-learning inversion of
+                marine-engineering forward problems and parameter identification.
+              </li>
+              <li>
+                Digital twin architecture for surface unmanned systems: joint development of the dynamics and
+                hydrodynamic modelling framework for an unmanned surface vessel.
+              </li>
+              <li>
+                Marine clean energy: dynamic response and economic modelling of offshore wind and wave farms;
+                ocean-current energy harvesting with flexible triboelectric nanogenerators (TENG) for
+                self-powered marine systems.
+              </li>
+              <li>
+                Smart marine aquaculture: hydrodynamic analysis of aquaculture facilities and trawl systems, and
+                TENG-based self-powered monitoring for smart farms.
+              </li>
+              <li>
+                Offshore rocket launch and recovery: neural networks and neural operators for complex marine
+                system modelling, including deck thermal-effect inversion and splashdown wave-field prediction.
+              </li>
+            </ul>
+          </article>
+          <article class="job">
+            <h3 data-i18n="x3_t">Shanghai Naai Laboratory Instrument Co., Ltd.</h3>
+            <p data-i18n="x3_role" class="position">Assistant R&D Engineer · Jan 2026 – Mar 2026</p>
+            <ul class="list" id="x3_b">
+              <li>
+                Hardware assembly, commissioning and baseline performance testing of new laboratory instruments,
+                supporting engineers through build-up and functional verification.
+              </li>
+              <li>
+                Organised R&D documentation and drafted technical documents, test records and experiment
+                reports, standardising how development artefacts are archived.
+              </li>
+              <li>Collected and screened test data, checking accuracy and completeness of the records.</li>
+            </ul>
+          </article>
+        </section>
+        <section class="block service">
+          <div class="section-head"><h2 data-i18n="svc_h">Academic service</h2></div>
+          <ul class="list" id="svc">
+            <li>Peer reviewer, <i>Journal of Operational Oceanography</i> — since Apr. 2025</li>
+            <li>Peer reviewer, <i>International Journal of Digital Earth</i> — since Oct. 2025</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span>© 2026 Yi Zhang · <span data-i18n="name">张仡</span></span
+      ><a data-i18n="top" href="#top" class="to-top">Back to top</a>
+    </footer>
+  </body>
 </html>
